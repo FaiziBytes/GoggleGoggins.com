@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+html,body{
+      scrollbar-width: none;
+}
+
+@font-face {
+      font-family: "ArchivoBlack";
+      src: url("/fonts/ArchivoBlack-Regular.ttf");
+      font-weight: 400;
+}
+@font-face {
+      font-family: "poppins";
+      src: url(/fonts/Poppins-Light.ttf);
+      
+      
+  
+}
+body{
+      background-color: #000000;
+}
